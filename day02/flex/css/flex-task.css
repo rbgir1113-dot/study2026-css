@@ -1,0 +1,24 @@
+#bg{
+  display: flex;
+  width: 100dvw;
+  height: 100dvh;
+  justify-content: center;
+  align-items: center;
+}
+
+#container{
+  display: inline-flex;
+  flex-direction: column;
+  padding: 20px;
+  border: solid 5px black;
+  /* 자식들 사이의 간격 */
+  gap: 10px;
+  
+}
+
+.item{  
+  width:200px;
+  height: 100px;
+  background-color: blue;
+  margin: 4px;
+}

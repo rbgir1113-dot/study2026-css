@@ -1,0 +1,14 @@
+#container{
+  width:calc(100% -40px);
+  height: 100vh;
+  border: solid 5px black;
+  margin: 0 auto;
+}
+
+
+
+#childern{
+  /* width:500px;
+  height:100%;
+  background-color: green; */
+}

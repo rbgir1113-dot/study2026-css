@@ -1,0 +1,15 @@
+#flex-wrapper{
+  width: 100px;
+  height: 100vh;
+  display:flex;
+  flex-direction: column;
+}
+
+
+.item{
+  width:100px;
+  height: 100px;
+  background-color: green;
+  margin: 4px;
+}
+

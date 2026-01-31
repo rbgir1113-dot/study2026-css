@@ -1,0 +1,13 @@
+/* >: 자식 선택자 */
+h1 > span {
+  color: red;
+}
+
+/* 자손 선택자 */
+h1 em {
+  color: green;
+}
+
+ul > li {
+  color: blue;
+}

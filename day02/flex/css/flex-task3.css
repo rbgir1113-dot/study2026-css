@@ -1,0 +1,28 @@
+/* #container{
+  display: inline-flex;
+  padding: 96px;
+  border: solid 5px black;
+}
+
+.box{
+  width:200px;
+  height:200px;
+  background-color: green;
+} */
+
+#container{
+  width: 400px;
+  height: 400px;
+  box-sizing: border-box;
+  border: solid 5px black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.box{
+  width:200px;
+  height:200px;
+  background-color: green;
+}
+

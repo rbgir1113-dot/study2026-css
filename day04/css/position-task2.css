@@ -1,0 +1,42 @@
+#wraper{
+  width:800px;
+}
+
+#img{
+  width: 100%;
+  background-image: url('../image/position-task2.jpg');
+  background-size: 100%;
+  padding-top: calc(100% / 1943*897);
+  position: relative;
+}
+
+.circle{
+  position: absolute;
+  z-index: 10;
+  width: 60px;
+}
+
+.circle1{
+  right: calc(27.5%);
+  top: calc(15%);
+}
+
+.circle2{
+  right: calc(42.5%);
+  top: calc(35%);
+}
+
+.circle3{
+  right: calc(5%);
+  bottom: calc(25%);
+}
+
+.circle4{
+  right: calc(3%);
+  bottom: calc(5%);
+}
+
+.circle5{
+  right: calc(25%);
+  bottom: calc(20%);
+}

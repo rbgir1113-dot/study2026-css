@@ -1,0 +1,7 @@
+#image-wrapper{
+  background-image : url(/day02/images/갱얼쥐.jpg);
+  background-size: 100%;
+  background-repeat: no-repeat;
+    padding-top: calc(100% / 4*6)
+}
+

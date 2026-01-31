@@ -1,0 +1,21 @@
+#title-container {
+  display: flex;
+  justify-content: center;
+
+}
+
+.title-wrapper{
+  width: 1440px;
+  display: flex;
+  justify-content: space-between;
+  
+}
+
+.title-category{
+  height: 27px;
+}
+
+.tilte-wrapper > a{
+  color: rgb(0, 0, 0);
+  text-decoration: rgb(0, 0, 0);
+}

@@ -1,0 +1,50 @@
+#bg{
+  display: flex;
+  width: 100dvw;
+  height: 100dvh;
+  justify-content: center;
+  align-items: center;
+}
+
+#container{
+  width: 510px;
+  display:flex;
+  flex-wrap:wrap;
+  border: solid 5px black;
+  padding: 20px;
+  gap: 10px;
+}
+
+.box1{
+  width: 300px;
+  height: 200px;
+  background-color: green;
+  box-sizing: border-box;
+}
+.box2{
+  width: 200px;
+  height: 200px;
+  background-color: yellow;
+  box-sizing: border-box;
+  border-radius: 50%;
+}
+.box3{
+  width: 300px;
+  height: 320px;
+  background-color: pink;
+  box-sizing: border-box;
+}
+
+.box4{
+  display: inline-flex;
+  flex-direction: column;
+  /* 자식들 사이의 간격 */
+  gap: 10px;
+  
+}
+
+.class{  
+  width:200px;
+  height:100px;
+  background-color: blue;
+}

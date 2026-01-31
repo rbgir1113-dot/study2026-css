@@ -1,0 +1,248 @@
+header{
+  display: flex;
+  justify-content: center;
+  height: 50px;
+  border-bottom: solid 1px rgba(0,0,0,0.06);
+  align-items: center;
+} 
+
+#layout{
+  display: flex;
+  justify-content: space-between;
+  width: 1280px;
+}
+
+
+
+
+/* 로고 */
+.logo{
+  width: 90px;
+}
+
+.icon-wrapper {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+}
+.icon-wrapper > span {
+  color : rgba(34, 34, 34, 0.2)
+}
+
+.icon {
+  width:28px;
+  height: 28px;
+}
+
+.icon-wrapper > a {
+  color: rgb(0, 0, 0);
+  text-decoration: rgb(0, 0, 0);
+}
+
+/* 스토어 정보 */
+
+#container2{
+  display: flex;
+  justify-content: center;
+}
+
+.info{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.kakao{
+  width: 180px;
+  height: 20px;
+  padding: 0px 0px 20px 0px
+}
+
+.info-wrapper{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 0px 15px;
+  margin: 0px 345px;
+}
+
+/* 카테고리 */
+#container3{
+  height: 48px;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: solid 1px rgba(0,0,0,0.1);
+}
+.category-wrapper{
+  width: 1280px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.category{
+  display:flex;
+  justify-content: space-between;
+  gap: 35px;
+  padding: 0px 385px 0px 0px;
+}
+
+.category > a{
+  color :rgb(0, 0, 0);
+  text-decoration: rgb(0, 0, 0);
+}
+
+.img{
+  width: 22px;
+  height: 22px;
+  align-items: center;
+}
+
+.search{
+  width:163px;
+  height: 24px;
+  display:flex;
+  border: solid 1px rgba(0,0,0,0.2);
+  border-radius: 5px;
+  padding: 5px 40px 5px 15px;  
+  color: #111;
+  font-size: 14p;
+}
+
+.search > input{
+  border: none;
+}
+
+/* 배너 */
+#container4{
+  display:flex;
+  justify-content: center;
+  margin: 30px 0 0 0;
+}
+
+/* 신상품 */
+/* #container5{
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+} */
+
+.new{
+  display:flex;
+  width: 750px;
+  gap: 4px;
+  padding: 0 14px 30px;
+  margin: 0 0 -30px;
+  border-bottom: 8px solid #f7f7f7;
+}
+
+.p1{
+  width: 150px;
+  height: 150px;
+  border-radius: 10px;
+}
+
+.sm{
+  display: inline-flex;
+  align-items: center;
+  margin: 0 3px 0 0;
+  color: #595959;
+  background-color: rgba(0,0,0,0.06);
+  font-size: 11px;
+  border-radius: 4px;;
+}
+
+.name{
+  font-size: 15px;
+}
+
+.won{
+  font-size: 17px;
+}
+
+.review{
+  font-size: 13px;
+}
+
+.object{
+  display: flex;
+  justify-content: end;
+}
+
+.title{
+  width: 750px;
+  display: flex;
+  justify-content: left;
+}
+.content{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.new > a {
+  color: rgb(0, 0, 0);
+  text-decoration: rgb(0, 0, 0);
+}
+
+.title > h4{
+  font-size: 20px;
+}
+
+
+/* 신상 카테고리 ul */
+#container6{
+  display:flex;
+  justify-content: center;
+  padding-top: 30px;
+}
+
+.logo1{
+  display:flex;
+  flex-direction: column;
+  width: 130px;
+  height: 73px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 0 18px;
+  padding: 0 6px;
+}
+
+.p2{
+  width:54px;
+  height:54px;
+  border-radius: 10px;
+  display: flex;
+}
+
+.ID{
+  display: flex;
+  justify-content: center;
+}
+
+.ul-wrapper{
+  display : flex;
+  justify-content: space-between;
+  
+}
+.short{
+  padding: 0 0 0 0;
+}
+
+.ul{
+  width: 750px;
+  height: 232px;
+  padding: 30px 0 0;
+  }
+
+.short > a {
+  color: rgb(0, 0, 0);
+  text-decoration: #000000;
+}
+
+ul{
+  padding: 0 0 10px 0;
+  border-bottom: 8px solid #f7f7f7;
+}

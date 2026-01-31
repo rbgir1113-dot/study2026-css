@@ -1,0 +1,152 @@
+.star {
+  width: 100px;
+  animation: twinkle 1s linear infinite;
+}
+
+h1 {
+  animation: fade-in 0.5s ease-in-out;
+}
+
+.ball {
+  width: 100px;
+  animation: bounce 0.5s linear infinite;
+  border-radius: 50%;
+}
+
+.animal {
+  width: 200px;
+  animation: samll-big 1s linear infinite;
+}
+
+#container {
+  display: flex;
+  gap: 4px;
+  position: relative;
+  left: 200px;
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+  background-color: orange;
+}
+
+.box:nth-child(1) {
+  animation: up-down 0.5s linear 2 forwards;
+}
+
+.box:nth-child(2) {
+  animation: up-down 0.5s linear 0.1s 2 forwards;
+}
+
+.box:nth-child(3) {
+  animation: up-down 0.5s linear 0.2s 2 forwards;
+}
+
+.box:nth-child(4) {
+  animation: up-down 0.5s linear 0.3s 2 forwards;
+}
+
+.box:nth-child(5) {
+  animation: up-down 0.5s linear 0.4s 2 forwards;
+}
+
+.box:nth-child(6) {
+  animation: up-down 0.5s linear 0.5s 2 forwards;
+}
+
+.loading {
+  width: 100px;
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  animation: loading-rotation 1s linear infinite;
+}
+
+
+.bg {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 1;
+}
+
+
+@keyframes loading-rotation {
+  0% {
+    transform: translate(-50%, -50%) rotate(0);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+
+@keyframes up-down {
+  0% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(0, -40px);
+  }
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+
+
+@keyframes samll-big {
+  0% {
+    transform: scale(1) rotate(30deg);
+  }
+  50% {
+    transform: scale(2) rotate(270deg);
+  }
+  100% {
+    transform: scale(1) rotate(10deg);
+  }
+}
+
+
+@keyframes bounce {
+  0% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(0, 200px);
+  }
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translate(0, 30px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(0, 0);
+  }
+}
+
+
+@keyframes twinkle {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}

@@ -1,0 +1,15 @@
+img{
+  /* 정중앙 배치(추천1) */
+  /* position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50% , -50%); */
+  transform: translate(200px, 0) rotate(60deg);
+}
+
+/* 
+  1.캐릭터를 하나 가져와서 
+  transform을 이용하여 오른쪽 200px
+  60도 각도로 돌리기
+*/
+

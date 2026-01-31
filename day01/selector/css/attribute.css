@@ -1,0 +1,21 @@
+/* 
+  태그[속성명 = '속성값']
+*/
+input[type='text'] {
+  border:solid 1px blue;
+}
+
+
+
+/* 비밀번호가 있는 전부를 green 색으로 채운다 */
+
+/* input[placeholder*='비밀번호'] {
+  border:solid 1px green;
+} */
+
+
+/* 비밀번호로 시작하는 단어로 green 색으로 채운다. */
+
+input[placeholder^='비밀번호'] {
+  border:solid 1px green;
+}

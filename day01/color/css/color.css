@@ -1,0 +1,18 @@
+/* 
+  각 컬러를 16진수, 2진수로 스타일 정의하기
+*/
+
+p.cyan-text{
+  color: #0FF;
+  color: rgb(0,255,255);
+}
+
+p.magenta-text{
+  color: #F0F;
+  color: rgb(255,0,255)
+}
+
+p.green-text{
+  color: #00FF00;
+  color: rgb(0,255,0);
+}
